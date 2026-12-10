@@ -1,0 +1,12 @@
+# Google Gmail API secrets — never upload
+credentials.json
+token.json
+
+# Recipient lists and send progress (personal data)
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
